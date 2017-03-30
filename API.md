@@ -1,7 +1,7 @@
 # Teams
 
 1. [List teams](#list-teams)
-2. [Get team](#get-teams)
+2. [Get team](#get-team)
 3. [Create team](#create-team)
 4. [Edit team](#edit-team)
 5. [Delete team](#delete-team)
