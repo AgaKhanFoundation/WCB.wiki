@@ -1,3 +1,30 @@
+# Participants
+
+1. [Register](#register-participant)
+
+## Register
+
+```
+POST /participant
+```
+
+### Parameters
+
+| Name | Type | Description |
+| --- | --- | --- |
+| fbid | string | **Required.** The Facebook ID of the participant. |
+
+### Response
+
+```
+Status: 201 Created
+{
+    "id": 1,
+    "createdAt": "...",
+    "updatedAt": "..."
+}
+```
+
 # Teams
 
 1. [List teams](#list-teams)
