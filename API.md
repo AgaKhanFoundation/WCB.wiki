@@ -1,11 +1,29 @@
 # Participants
 
-1. [Register](#register-participant)
+1. [Get participant](#get-participant)
+2. [Create participant](#create-participant)
+3. [Delete participant](#delete-participant)
 
-## Register
+## Get participant
 
 ```
-POST /participant
+GET /participants/:fbid
+```
+
+### Response
+
+```
+Status: 200 OK
+{
+    "id": 1,
+    "fbid": "p1"
+}
+```
+
+## Create participant
+
+```
+POST /participants
 ```
 
 ### Parameters
@@ -20,9 +38,20 @@ POST /participant
 Status: 201 Created
 {
     "id": 1,
-    "createdAt": "...",
-    "updatedAt": "..."
+    "fbid": "p1"
 }
+```
+
+## Delete participant
+
+```
+DELETE /participants/:fbid
+```
+
+### Response
+
+```
+Status: 204 No Content
 ```
 
 # Teams
@@ -46,9 +75,7 @@ Status: 200 OK
 [
   {
     "id": 1,
-    "name": "team1",
-    "createdAt": "...",
-    "updatedAt": "..."
+    "name": "team1"
   }
 ]
 ```
@@ -65,9 +92,7 @@ GET /teams/:id
 Status: 200 OK
 {
     "id": 1,
-    "name": "team1",
-    "createdAt": "...",
-    "updatedAt": "..."
+    "name": "team1"
 }
 ```
 
@@ -89,9 +114,7 @@ POST /teams
 Status: 201 Created
 {
     "id": 1,
-    "name": "team1",
-    "createdAt": "...",
-    "updatedAt": "..."
+    "name": "team1"
 }
 ```
 
