@@ -1,3 +1,10 @@
+# Endpoints
+
+* [Participants](#participants)
+* [Teams](#teams)
+
+***
+
 # Participants
 
 1. [Get participant](#get-participant)
