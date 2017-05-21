@@ -17,7 +17,7 @@ Status: 200 OK
 [
   {
     "id": 1,
-    "name": "team1"
+    "name": "t1"
   }
 ]
 ```
@@ -33,8 +33,8 @@ GET /teams/:id
 ```
 Status: 200 OK
 {
-    "id": 1,
-    "name": "team1"
+  "id": 1,
+  "name": "t1"
 }
 ```
 
@@ -55,8 +55,8 @@ POST /teams
 ```
 Status: 201 Created
 {
-    "id": 1,
-    "name": "team1"
+  "id": 1,
+  "name": "t1"
 }
 ```
 
@@ -70,15 +70,13 @@ PATCH /teams/:id
 
 | Name | Type | Description |
 | --- | --- | --- |
-| name | string | **Required.** The name of the team. |
+| name | string | The name of the team. |
 
 ### Response
 
 ```
 Status: 200 OK
-[
-    1
-]
+[1]
 ```
 
 ## Delete team
