@@ -17,7 +17,20 @@ Status: 200 OK
 [
   {
     "id": 1,
-    "name": "t1"
+    "name": "t1",
+    "participants": [
+      {
+        "id": 1,
+        "fbid": "p1"
+      }
+    ],
+    "achievements": [
+      {
+        "id": 1,
+        "name": "a1",
+        "distance": 1
+      }
+    ]
   }
 ]
 ```
@@ -34,7 +47,20 @@ GET /teams/:id
 Status: 200 OK
 {
   "id": 1,
-  "name": "t1"
+  "name": "t1",
+  "participants": [
+    {
+      "id": 1,
+      "fbid": "p1"
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "name": "a1",
+      "distance": 1
+    }
+  ]
 }
 ```
 

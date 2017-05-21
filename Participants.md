@@ -14,8 +14,49 @@ GET /participants/:fbid
 ```
 Status: 200 OK
 {
+  "id": 1,
+  "fbid": "p1",
+  "team_id": 1,
+  "source_id": 1,
+  "cause_id": 1,
+  "event_id": 1,
+  "team": {
     "id": 1,
-    "fbid": "p1"
+    "name": "t1",
+    "participants": [
+      {
+        "id": 1,
+        "fbid": "p1"
+      }
+    ],
+    "achievements": [
+      {
+        "id": 1,
+        "name": "a1",
+        "distance": 1
+      }
+    ]
+  },
+  "cause": {
+    "id": 1,
+    "name": "c1"
+  },
+  "event": {
+    "id": 1,
+    "name": "e1",
+    "description": "E1.",
+    "start_date": "2017-02-01T00:00:00.000Z",
+    "end_date": "2017-12-31T00:00:00.000Z",
+    "team_limit": 1,
+    "team_building_start": "2017-01-01T00:00:00.000Z",
+    "team_building_end": "2017-01-31T00:00:00.000Z",
+    "locality_id": 1,
+    "cause_id": 1
+  },
+  "source": {
+    "id": 1,
+    "name": "s1"
+  }
 }
 ```
 

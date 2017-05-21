@@ -70,9 +70,9 @@ POST /achievement
 ```
 Status: 201 Created
 {
-  "id": 2,
-  "name": "a2",
-  "distance": "2"
+  "id": 1,
+  "name": "a1",
+  "distance": "1"
 }
 ```
 

@@ -100,7 +100,7 @@ Status: 201 Created
   "end_date": "2017-12-31T00:00:00.000Z",
   "team_limit": 1,
   "team_building_start": "2017-01-01T00:00:00.000Z",
-  "team_building_end": "2017-01-31T00:00:00.000Z",
+  "team_building_end": "2017-01-31T00:00:00.000Z"
 }
 ```
 
