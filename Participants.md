@@ -53,6 +53,15 @@ Status: 200 OK
     "locality_id": 1,
     "cause_id": 1
   },
+  "records": [
+    {
+      "id": 1,
+      "date": "2017-02-01T00:00:00.000Z",
+      "distance": 1,
+      "participant_id": 1,
+      "source_id": 1
+    }
+  ],
   "source": {
     "id": 1,
     "name": "s1"
