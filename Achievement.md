@@ -79,7 +79,7 @@ Status: 201 Created
 ## Edit achievement
 
 ```
-PATCH /achievements/:id
+PATCH /achievement/:id
 ```
 
 ### Parameters
@@ -99,7 +99,7 @@ Status: 200 OK
 ## Delete achievement
 
 ```
-DELETE /achievements/:id
+DELETE /achievement/:id
 ```
 
 ### Response
