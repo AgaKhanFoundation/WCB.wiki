@@ -1,8 +1,9 @@
 1. [List teams](#list-teams)
 2. [Get team](#get-team)
-3. [Create team](#create-team)
-4. [Edit team](#edit-team)
-5. [Delete team](#delete-team)
+3. [Get team statistics](#get-team-statistics)
+4. [Create team](#create-team)
+5. [Edit team](#edit-team)
+6. [Delete team](#delete-team)
 
 ## List teams
 
@@ -61,6 +62,21 @@ Status: 200 OK
       "distance": 1
     }
   ]
+}
+```
+
+## Get team statistics
+
+```
+GET /teams/:id/stats
+```
+
+### Response
+
+```
+Status: 200 OK
+{
+  "distance": 1
 }
 ```
 

@@ -1,7 +1,8 @@
 1. [Get participant](#get-participant)
-2. [Create participant](#create-participant)
-3. [Edit participant](#edit-participant)
-4. [Delete participant](#delete-participant)
+2. [Get participant statistics](#get-participant-statistics)
+3. [Create participant](#create-participant)
+4. [Edit participant](#edit-participant)
+5. [Delete participant](#delete-participant)
 
 ## Get participant
 
@@ -66,6 +67,21 @@ Status: 200 OK
     "id": 1,
     "name": "s1"
   }
+}
+```
+
+## Get participant statistics
+
+```
+GET /participants/:fbid/stats
+```
+
+### Response
+
+```
+Status: 200 OK
+{
+  "distance": 1
 }
 ```
 
