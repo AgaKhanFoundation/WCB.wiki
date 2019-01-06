@@ -110,7 +110,7 @@ Status: 201 Created
 ## Edit participant
 
 ```
-PATCH /participants/:id
+PATCH /participants/:fbid
 ```
 
 ### Parameters
