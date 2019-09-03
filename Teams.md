@@ -19,6 +19,8 @@ Status: 200 OK
   {
     "id": 1,
     "name": "t1",
+    "image": null,
+    "creator_id": "p1",
     "participants": [
       {
         "id": 1,
@@ -49,6 +51,8 @@ Status: 200 OK
 {
   "id": 1,
   "name": "t1",
+  "image": null,
+  "creator_id": "p1",
   "participants": [
     {
       "id": 1,
@@ -91,6 +95,7 @@ POST /teams
 | Name | Type | Description |
 | --- | --- | --- |
 | name | string | **Required.** The name of the team. |
+| creator_id | integer | **Required.** The fbid of the creator. |
 
 ### Response
 
@@ -98,7 +103,8 @@ POST /teams
 Status: 201 Created
 {
   "id": 1,
-  "name": "t1"
+  "name": "t1",
+  "creator_id": "p1"
 }
 ```
 
