@@ -95,7 +95,7 @@ POST /teams
 | Name | Type | Description |
 | --- | --- | --- |
 | name | string | **Required.** The name of the team. |
-| creator_id | integer | **Required.** The fbid of the creator. |
+| creator_id | string | **Required.** The fbid of the creator. |
 
 ### Response
 
