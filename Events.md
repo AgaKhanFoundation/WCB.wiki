@@ -24,6 +24,7 @@ Status: 200 OK
     "team_limit": 1,
     "team_building_start": "2017-01-01T00:00:00.000Z",
     "team_building_end": "2017-01-31T00:00:00.000Z",
+    "default_steps": 1000000,
     "locality_id": 1,
     "cause_id": 1,
     "cause": {
@@ -57,6 +58,7 @@ Status: 200 OK
   "team_limit": 1,
   "team_building_start": "2017-01-01T00:00:00.000Z",
   "team_building_end": "2017-01-31T00:00:00.000Z",
+  "default_steps": 1000000,
   "locality_id": 1,
   "cause_id": 1,
   "cause": {
@@ -87,6 +89,7 @@ POST /events
 | team_limit | integer | **Required.** The team size limit of the event. |
 | team_building_start | date | **Required.** The date at which team building may start of the event. |
 | team_building_end | date | **Required.** The date at which team building must end of the event. |
+| default_steps | integer | **Required.** The default number of steps that each participant will commit to for this event. |
 
 ### Response
 
@@ -101,6 +104,7 @@ Status: 201 Created
   "team_limit": 1,
   "team_building_start": "2017-01-01T00:00:00.000Z",
   "team_building_end": "2017-01-31T00:00:00.000Z"
+  "default_steps": 1000000,
 }
 ```
 
@@ -121,6 +125,7 @@ PATCH /events/:id
 | team_limit | integer | The team size limit of the event. |
 | team_building_start | date | The date at which team building may start of the event. |
 | team_building_end | date | The date at which team building must end of the event. |
+| default_steps | integer | The default number of steps that each participant will commit to for this event. |
 | cause_id | integer | The cause_id of the event. |
 | locality_id | integer | The locality_id of the event. |
 
