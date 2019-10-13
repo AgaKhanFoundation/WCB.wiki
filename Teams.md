@@ -21,6 +21,7 @@ Status: 200 OK
     "name": "t1",
     "image": null,
     "creator_id": "p1",
+    "hidden": false,
     "participants": [
       {
         "id": 1,
@@ -53,6 +54,7 @@ Status: 200 OK
   "name": "t1",
   "image": null,
   "creator_id": "p1",
+  "hidden": false,
   "participants": [
     {
       "id": 1,
@@ -96,6 +98,7 @@ POST /teams
 | --- | --- | --- |
 | name | string | **Required.** The name of the team. |
 | creator_id | string | **Required.** The fbid of the creator. |
+| hidden | boolean | The visibility status of the team. Defaults to `false`. |
 
 ### Response
 
@@ -105,6 +108,7 @@ Status: 201 Created
   "id": 1,
   "name": "t1",
   "creator_id": "p1"
+  "hidden": false,
 }
 ```
 
@@ -119,6 +123,8 @@ PATCH /teams/:id
 | Name | Type | Description |
 | --- | --- | --- |
 | name | string | The name of the team. |
+| creator_id | string | The fbid of the creator. |
+| hidden | boolean | The visibility status of the team. |
 
 ### Response
 
