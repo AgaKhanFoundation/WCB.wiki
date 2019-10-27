@@ -17,6 +17,7 @@ Status: 200 OK
 {
   "id": 1,
   "fbid": "p1",
+  "registered": false
   "team_id": 1,
   "source_id": 1,
   "cause_id": 1,
@@ -96,6 +97,7 @@ POST /participants
 | Name | Type | Description |
 | --- | --- | --- |
 | fbid | string | **Required.** The Facebook ID of the participant. |
+| registered | boolean | The registration status of the participant with AKF. Defaults to `false`. |
 
 ### Response
 
@@ -104,6 +106,7 @@ Status: 201 Created
 {
     "id": 1,
     "fbid": "p1"
+    "registered": false
 }
 ```
 
@@ -118,6 +121,7 @@ PATCH /participants/:fbid
 | Name | Type | Description |
 | --- | --- | --- |
 | fbid | string | The Facebook ID of the participant. |
+| registered | boolean | The registration status of the participant with AKF. |
 | team_id | integer | The team of the participant. |
 | event_id | integer | The event of the participant. |
 | source_id | integer | The source of the participant. |
