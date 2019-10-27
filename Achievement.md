@@ -75,6 +75,10 @@ POST /achievement
 | sequence | integer | **Required.** The sequence of the achievement. |
 | name | string | **Required.** The name of the achievement. |
 | distance | integer | **Required.** The distance of the achievement. |
+| title | string | The title of the achievement content. |
+| subtitle | string | The subtitle of the achievement content. |
+| description | string | The description of the achievement content. |
+| media | string | Space-separated URLs corresponding to media items for the achievement content. |
 
 ### Response
 
@@ -105,6 +109,10 @@ PATCH /achievement/:id
 | sequence | integer | The sequence of the achievement. |
 | name | string | The name of the achievement. |
 | distance | integer | The distance of the achievement. |
+| title | string | The title of the achievement content. |
+| subtitle | string | The subtitle of the achievement content. |
+| description | string | The description of the achievement content. |
+| media | string | Space-separated URLs corresponding to media items for the achievement content. |
 
 ### Response
 
