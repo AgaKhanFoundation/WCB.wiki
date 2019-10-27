@@ -17,8 +17,13 @@ Status: 200 OK
 [
   {
     "id": 1,
+    "sequence": 1,
     "name": "a1",
     "distance": 1,
+    "title": "First Stop",
+    "subtitle": "Our Story",
+    "description": "Our institutions have been developed to deliver world-class support to residents of this city.",
+    "media": "https://example.com/media.jpg https://example.com/media.mov",
     "teams": [
       {
         "id": 1,
@@ -41,8 +46,13 @@ GET /achievement/:id
 Status: 200 OK
 {
   "id": 1,
+  "sequence": 1,
   "name": "a1",
   "distance": 1,
+  "title": "First Stop",
+  "subtitle": "Our Story",
+  "description": "Our institutions have been developed to deliver world-class support to residents of this city.",
+  "media": "https://example.com/media.jpg https://example.com/media.mov",
   "teams": [
     {
       "id": 1,
@@ -62,6 +72,7 @@ POST /achievement
 
 | Name | Type | Description |
 | --- | --- | --- |
+| sequence | integer | **Required.** The sequence of the achievement. |
 | name | string | **Required.** The name of the achievement. |
 | distance | integer | **Required.** The distance of the achievement. |
 
@@ -71,8 +82,13 @@ POST /achievement
 Status: 201 Created
 {
   "id": 1,
+  "sequence": 1,
   "name": "a1",
   "distance": "1"
+  "title": "First Stop",
+  "subtitle": "Our Story",
+  "description": "Our institutions have been developed to deliver world-class support to residents of this city.",
+  "media": "https://example.com/media.jpg https://example.com/media.mov",
 }
 ```
 
@@ -86,6 +102,7 @@ PATCH /achievement/:id
 
 | Name | Type | Description |
 | --- | --- | --- |
+| sequence | integer | The sequence of the achievement. |
 | name | string | The name of the achievement. |
 | distance | integer | The distance of the achievement. |
 
