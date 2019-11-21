@@ -112,6 +112,7 @@ POST /teams
 | Name | Type | Description |
 | --- | --- | --- |
 | name | string | **Required.** The name of the team. |
+| image | string | The URL for the team image. |
 | creator_id | string | **Required.** The fbid of the creator. |
 | hidden | boolean | The visibility status of the team. Defaults to `false`. |
 
@@ -122,8 +123,9 @@ Status: 201 Created
 {
   "id": 1,
   "name": "t1",
-  "creator_id": "p1"
-  "hidden": false,
+  "image": null,
+  "creator_id": "p1",
+  "hidden": false
 }
 ```
 
@@ -138,6 +140,7 @@ PATCH /teams/:id
 | Name | Type | Description |
 | --- | --- | --- |
 | name | string | The name of the team. |
+| image | string | The URL for the team image. |
 | creator_id | string | The fbid of the creator. |
 | hidden | boolean | The visibility status of the team. |
 
