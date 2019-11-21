@@ -1,6 +1,6 @@
 1. [List teams](#list-teams)
-2. [Get team](#get-team)
-3. [Get team statistics](#get-team-statistics)
+2. [Get team statistics](#get-team-statistics)
+3. [Get team](#get-team)
 4. [Create team](#create-team)
 5. [Edit team](#edit-team)
 6. [Delete team](#delete-team)
@@ -39,6 +39,36 @@ Status: 200 OK
 ]
 ```
 
+## Get team statistics
+
+```
+GET /teams/stats/:event
+```
+
+### Response
+
+```
+Status: 200 OK
+[
+  {
+    "id": 1,
+    "name": "t1",
+    "image": null,
+    "hidden": false,
+    "distance": 10000,
+    "commitment": 100000
+  },
+  {
+    "id": 2,
+    "name": "t2",
+    "image": null,
+    "hidden": false,
+    "distance": 20000,
+    "commitment": 200000
+  }    
+]
+```
+
 ## Get team
 
 ```
@@ -68,21 +98,6 @@ Status: 200 OK
       "distance": 1
     }
   ]
-}
-```
-
-## Get team statistics
-
-```
-GET /teams/:id/stats
-```
-
-### Response
-
-```
-Status: 200 OK
-{
-  "distance": 1
 }
 ```
 
